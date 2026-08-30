@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Ammayi Garu ❤️</title>
+
+<style>
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    min-height:100vh;
+    font-family:"Segoe UI",Arial,sans-serif;
+    overflow-x:hidden;
+    color:#fff;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(255,255,255,.12),
+            transparent 25%
+        ),
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(255,100,180,.18),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #18001f,
+            #3b092f,
+            #760d45,
+            #21001f
+        );
+}
+
+
+/* =========================
+   PARTICLES
+========================= */
+
+#particles{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+}
+
+.sparkle{
+    position:absolute;
+    width:4px;
+    height:4px;
+    background:#fff;
+    border-radius:50%;
+
+    animation:sparkle 3s infinite ease-in-out;
+}
+
+@keyframes sparkle{
+
+    0%,100%{
+        opacity:0;
+        transform:scale(.3);
+    }
+
+    50%{
+        opacity:1;
+        transform:scale(1.5);
+    }
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+.float-heart{
+    position:absolute;
+    bottom:-50px;
+    animation:floatUp linear forwards;
+    opacity:.7;
+}
+
+@keyframes floatUp{
+
+    from{
+        transform:translateY(0) rotate(0);
+        opacity:0;
+    }
+
+    15%{
+        opacity:.8;
+    }
+
+    to{
+        transform:translateY(-115vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   MUSIC BUTTON
+========================= */
+
+.music{
+    position:fixed;
+
+    top:18px;
+    right:18px;
+
+    z-index:20;
+
+    padding:11px 18px;
+
+    border:1px solid rgba(255,255,255,.25);
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.12);
+
+    color:#fff;
+
+    backdrop-filter:blur(12px);
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.music:hover{
+    transform:scale(1.05);
+}
+
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    position:relative;
+    z-index:2;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+    align-items:center;
+
+    padding:75px 18px 30px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card{
+    width:100%;
+    max-width:560px;
+
+    padding:42px 30px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.09);
+
+    backdrop-filter:blur(20px);
+
+    box-shadow:0 25px 80px rgba(0,0,0,.4);
+
+    animation:appear .8s ease;
+}
+
+@keyframes appear{
+
+    from{
+        opacity:0;
+        transform:translateY(30px) scale(.96);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0) scale(1);
+    }
+}
+
+
+/* =========================
+   HEART
+========================= */
+
+.heart{
+    font-size:72px;
+
+    animation:heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.16);
+    }
+}
+
+
+/* =========================
+   HEADINGS
+========================= */
+
+h1{
+    margin:18px 0;
+
+    font-size:34px;
+
+    color:#fff;
+
+    text-shadow:0 0 25px rgba(255,100,180,.6);
+}
+
+h2{
+    margin:15px 0;
+    color:#ffd6e8;
+}
+
+
+/* =========================
+   TEXT
+========================= */
+
+p{
+    color:#f9dce9;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin:12px 0;
+}
+
+
+/* =========================
+   TYPING
+========================= */
+
+.typing{
+    min-height:70px;
+
+    font-size:19px;
+
+    color:#ffe6f0;
+
+    line-height:1.7;
+}
+
+.cursor{
+    display:inline-block;
+
+    width:2px;
+
+    height:20px;
+
+    background:#fff;
+
+    margin-left:3px;
+
+    animation:blink .7s infinite;
+}
+
+@keyframes blink{
+
+    50%{
+        opacity:0;
+    }
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons{
+    margin-top:28px;
+}
+
+button{
+    font-family:inherit;
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+
+/* YES */
+
+.yes{
+    padding:15px 34px;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3d81,
+            #ff76a8
+        );
+
+    color:#fff;
+
+    font-size:19px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(255,50,130,.35);
+}
+
+
+/* NO */
+
+.no{
+    padding:15px 28px;
+
+    border-radius:40px;
+
+    background:rgba(255,255,255,.12);
+
+    color:#fff;
+
+    font-size:18px;
+
+    border:1px solid rgba(255,255,255,.2);
+}
+
+
+/* NEXT + SURPRISE */
+
+.next,
+.surprise{
+
+    margin-top:25px;
+
+    padding:15px 30px;
+
+    border-radius:40px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff3d81,
+            #ff76a8
+        );
+
+    color:#fff;
+
+    font-size:18px;
+
+    box-shadow:
+        0 10px 30px
+        rgba(255,50,130,.3);
+}
+
+
+.yes:hover,
+.next:hover,
+.surprise:hover{
+
+    transform:scale(1.08);
+}
+
+.no:hover{
+    transform:scale(.96);
+}
+
+
+/* =========================
+   LOVE LETTER
+========================= */
+
+.letter{
+
+    margin-top:20px;
+
+    padding:25px;
+
+    text-align:left;
+
+    border-radius:22px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+}
+
+.letter p{
+    margin:15px 0;
+}
+
+
+/* =========================
+   SINGLE PHOTO
+========================= */
+
+.photo-box{
+
+    width:180px;
+
+    height:220px;
+
+    margin:25px auto;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.08);
+
+    box-shadow:
+        0 12px 35px
+        rgba(0,0,0,.35);
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+}
+
+.photo-box img{
+
+    width:100%;
+
+    height:100%;
+
+    display:block;
+
+    object-fit:cover;
+}
+
+
+/* =========================
+   SECRET INPUT
+========================= */
+
+.secret-input{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:15px 18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    font-size:17px;
+
+    background:rgba(255,255,255,.9);
+
+    color:#4b1735;
+}
+
+
+/* ERROR */
+
+.error{
+
+    color:#ffb1ca;
+
+    margin-top:12px;
+
+    min-height:25px;
+}
+
+
+/* =========================
+   SECRET MESSAGE
+========================= */
+
+.secret-message{
+
+    margin-top:22px;
+
+    padding:22px;
+
+    border-radius:20px;
+
+    background:rgba(255,255,255,.08);
+
+    display:none;
+
+    animation:appear .8s ease;
+}
+
+
+/* =========================
+   FINAL
+========================= */
+
+.final{
+
+    font-size:22px;
+
+    color:#fff;
+
+    font-weight:bold;
+}
+
+
+/* =========================
+   FINAL MESSAGE
+========================= */
+
+.final-message{
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,60,130,.15),
+            rgba(255,255,255,.08)
+        );
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    animation:appear 1s ease;
+}
+
+
+/* =========================
+   BURST HEART
+========================= */
+
+.burst-heart{
+
+    position:fixed;
+
+    left:50%;
+    top:50%;
+
+    z-index:50;
+
+    font-size:28px;
+
+    pointer-events:none;
+
+    transition:1.5s ease;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:600px){
+
+    .container{
+
+        padding:
+            75px
+            12px
+            25px;
+    }
+
+    .card{
+
+        padding:
+            32px
+            20px;
+
+        border-radius:25px;
+    }
+
+    h1{
+        font-size:27px;
+    }
+
+    p{
+        font-size:16px;
+    }
+
+    .heart{
+        font-size:58px;
+    }
+
+    .yes,
+    .no{
+
+        display:block;
+
+        width:90%;
+
+        margin:12px auto;
+    }
+
+    .letter{
+        padding:18px;
+    }
+
+    .music{
+
+        top:12px;
+        right:12px;
+
+        font-size:13px;
+    }
+
+    .photo-box{
+
+        width:180px;
+        height:220px;
+    }
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- PARTICLES -->
+
+<div id="particles"></div>
+
+
+<!-- MUSIC BUTTON -->
+
+<button
+    class="music"
+    id="musicBtn"
+    onclick="toggleMusic()">
+
+    🎵 Play Music
+
+</button>
+
+
+<!-- MAIN APP -->
+
+<div
+    class="container"
+    id="app">
+
+</div>
+
+
+<script>
+
+
+/* =========================
+   BACKGROUND SPARKLES
+========================= */
+
+const particles =
+    document.getElementById("particles");
+
+
+for(let i=0;i<45;i++){
+
+    const s =
+        document.createElement("div");
+
+    s.className="sparkle";
+
+    s.style.left =
+        Math.random()*100+"%";
+
+    s.style.top =
+        Math.random()*100+"%";
+
+    s.style.animationDelay =
+        Math.random()*3+"s";
+
+    particles.appendChild(s);
+}
+
+
+/* =========================
+   FLOATING HEARTS
+========================= */
+
+function createHeart(){
+
+    const h =
+        document.createElement("div");
+
+    h.className="float-heart";
+
+    const hearts=[
+        "❤️",
+        "💗",
+        "💖",
+        "💕",
+        "💓",
+        "💞"
+    ];
+
+    h.innerText =
+        hearts[
+            Math.floor(
+                Math.random()*hearts.length
+            )
+        ];
+
+    h.style.left =
+        Math.random()*100+"%";
+
+    h.style.fontSize =
+        (16+Math.random()*25)+"px";
+
+    h.style.animationDuration =
+        (6+Math.random()*6)+"s";
+
+    particles.appendChild(h);
+
+    setTimeout(()=>{
+
+        h.remove();
+
+    },13000);
+}
+
+
+setInterval(
+    createHeart,
+    700
+);
+
+
+/* =========================
+   TYPING EFFECT
+========================= */
+
+function typing(element,text){
+
+    let i=0;
+
+    function write(){
+
+        if(i<text.length){
+
+            element.innerHTML =
+                text.substring(0,i+1)
+                +
+                `<span class="cursor"></span>`;
+
+            i++;
+
+            setTimeout(
+                write,
+                42
+            );
+
+        }else{
+
+            element.innerHTML =
+                text
+                +
+                `<span class="cursor"></span>`;
+        }
+    }
+
+    write();
+}
+
+
+/* =========================
+   REAL MUSIC 🎵
+========================= */
+
+/*
+   Your file:
+
+   music/love-song.mpeg
+*/
+
+let playing=false;
+
+const loveSong =
+    new Audio("music/love-song.mpeg");
+
+loveSong.loop=true;
+
+loveSong.volume=0.6;
+
+
+/* =========================
+   MUSIC CONTROL
+========================= */
+
+function toggleMusic(){
+
+    const btn =
+        document.getElementById(
+            "musicBtn"
+        );
+
+
+    if(!playing){
+
+        loveSong.play()
+        .then(()=>{
+
+            playing=true;
+
+            btn.innerText =
+                "🔇 Stop Music";
+
+        })
+        .catch(()=>{
+
+            btn.innerText =
+                "🎵 Tap Again";
+
+        });
+
+    }else{
+
+        loveSong.pause();
+
+        playing=false;
+
+        btn.innerText =
+            "🎵 Play Music";
+    }
+}
+
+
+/* =========================
+   START MUSIC AFTER YES
+========================= */
+
+function startLoveSong(){
+
+    loveSong.play()
+    .then(()=>{
+
+        playing=true;
+
+        const btn =
+            document.getElementById(
+                "musicBtn"
+            );
+
+        if(btn){
+
+            btn.innerText =
+                "🔇 Stop Music";
+        }
+
+    })
+    .catch(()=>{
+
+        console.log(
+            "Browser blocked music."
+        );
+    });
+}
+
+
+/* =========================
+   HOME PAGE
+========================= */
+
+function homePage(){
+
+    app.innerHTML=`
+
+        <div class="card">
+
+            <div class="heart">
+                ❤️
+            </div>
+
+            <h1>
+                Hey Ammayi Garu 🥺
+            </h1>
+
+            <div
+                class="typing"
+                id="typing">
+            </div>
+
+            <div class="buttons">
+
+                <button
+                    class="yes"
+                    id="yes">
+
+                    YES ❤️
+
+                </button>
+
+
+                <button
+                    class="no"
+                    id="no">
+
+                    NO 😭
+
+                </button>
+
+            </div>
+
+        </div>
+    `;
+
+
+    typing(
+
+        document.getElementById(
+            "typing"
+        ),
+
+        "I have something special to ask you... Will you stay as my special person? 🫶"
+    );
+
+
+    let size=19;
+
+    let count=0;
+
+
+    const yes =
+        document.getElementById("yes");
+
+    const no =
+        document.getElementById("no");
+
+
+    const messages=[
+
+        "Are you sure? 🥺",
+
+        "Think again Ammayi Garu 😭",
+
+        "Really? 😭",
+
+        "Nannu ila vadileyaku 😂",
+
+        "One more chance please 🥹",
+
+        "You know YES is the correct answer 😌❤️"
+    ];
+
+
+    /* NO BUTTON */
+
+    no.onclick=()=>{
+
+        count++;
+
+        no.innerText =
+            messages[
+                Math.min(
+                    count-1,
+                    messages.length-1
+                )
+            ];
+
+
+        size += 5;
+
+
+        yes.style.fontSize =
+            size+"px";
+
+
+        yes.style.padding =
+            "18px 38px";
+
+
+        if(count>=6){
+
+            no.innerText =
+                "Okay... YES? 🥺❤️";
+        }
+    };
+
+
+    /* YES BUTTON */
+
+    yes.onclick=()=>{
+
+        /*
+           IMPORTANT:
+           User clicked YES,
+           so browser allows audio.
+        */
+
+        startLoveSong();
+
+
+        heartBurst();
+
+
+        setTimeout(
+            letterPage,
+            700
+        );
+    };
+}
+
+
+/* =========================
+   LOVE LETTER PAGE
+========================= */
+
+function letterPage(){
+
+    app.innerHTML=`
+
+        <div class="card">
+
+            <div class="heart">
+                💌
+            </div>
+
+
+            <h1>
+                For You, Anjali ❤️
+            </h1>
+
+
+            <div class="letter">
+
+                <p>
+                    Hey Ammayi Garu... 🥺
+                </p>
+
+
+                <p>
+                    Nuvvu naa life lo just
+                    oka friend kaadu.
+                    Nuvvu naaku chala
+                    special person.
+                    ❤️
+                </p>
+
+
+                <p>
+                    Ninnu first time
+                    namminappudu,
+                    aa trust entha special oo
+                    appudu teliyaledu.
+                    Kani ippudu venakki
+                    chusthe,
+                    <b>
+                    nenu first genuinely
+                    trust chesina person nuvve.
+                    </b>
+                </p>
+
+
+                <p>
+                    Friendship tho start
+                    ayina mana bond,
+                    somewhere along the way,
+                    naaku inka special
+                    ayipoyindi.
+                </p>
+
+
+                <p>
+                    And yes...
+                    <b>
+                    naa first love kuda nuvve.
+                    </b>
+                    ❤️
+                </p>
+
+
+                <p>
+                    Nenu perfect person ni
+                    kaakapovachu.
+                    Naa feelings ni perfect ga
+                    express cheyyalekapovachu.
+                    Kani ninnu respect chestha,
+                    trust chestha,
+                    and nee presence ni
+                    value chestha.
+                </p>
+
+
+                <p>
+                    Mana madhya em jarigina,
+                    mana friendship naaku
+                    always special.
+                    🫶
+                </p>
+
+
+                <p>
+                    Ee website simple code ayina,
+                    daani venakala unna
+                    feeling matram genuine.
+                    ❤️
+                </p>
+
+
+                <p>
+                    <b>
+                    Thank you for being someone
+                    I could trust.
+                    </b>
+                </p>
+
+            </div>
+
+
+            <button
+                class="next"
+                onclick="memoryPage()">
+
+                One More Thing... 👉
+
+            </button>
+
+        </div>
+    `;
+}
+
+
+/* =========================
+   MEMORY PAGE
+========================= */
+
+function memoryPage(){
+
+    app.innerHTML=`
+
+        <div class="card">
+
+            <div class="heart">
+                ✨
+            </div>
+
+
+            <h1>
+                One Little Memory...
+            </h1>
+
+
+            <div class="photo-box">
+
+                <img
+                    src="images/anjali1.jpeg"
+                    alt="Anjali">
+
+            </div>
+
+
+            <div
+                class="typing"
+                id="memoryText">
+            </div>
+
+
+            <button
+                class="next"
+                onclick="secretPage()">
+
+                There's Something Secret 🔐
+
+            </button>
+
+        </div>
+    `;
+
+
+    typing(
+
+        document.getElementById(
+            "memoryText"
+        ),
+
+        "Some people become important without even trying... and somehow, you became one of those people for me. ❤️"
+    );
+}
+
+
+/* =========================
+   SECRET PAGE
+========================= */
+
+function secretPage(){
+
+    app.innerHTML=`
+
+        <div class="card">
+
+            <div class="heart">
+                🔐
+            </div>
+
+
+            <h1>
+                Secret Message
+            </h1>
+
+
+            <p>
+                Only someone special
+                should open this.
+                👀❤️
+            </p>
+
+
+            <input
+                id="password"
+                class="secret-input"
+                type="password"
+                placeholder="Enter secret word..."
+            >
+
+
+            <button
+                class="next"
+                onclick="unlock()">
+
+                Unlock ❤️
+
+            </button>
+
+
+            <div
+                class="error"
+                id="error">
+            </div>
+
+
+            <div
+                class="secret-message"
+                id="secretMessage">
+
+
+                <h2>
+                    For Ammayi Garu 🥺❤️
+                </h2>
+
+
+                <p>
+                    Naa life lo first
+                    genuinely nammina
+                    person nuvve.
+                </p>
+
+
+                <p>
+                    Naa first love
+                    kuda nuvve.
+                </p>
+
+
+                <p>
+                    And the biggest thing
+                    I want you to know is...
+                    <b>
+                    I trust you.
+                    </b>
+                    ❤️
+                </p>
+
+
+                <p>
+                    Nuvvu naa life lo
+                    undadam itself
+                    naaku oka special feeling.
+                </p>
+
+
+                <p>
+                    Nannu vadilesina
+                    situations vachina,
+                    misunderstandings vachina,
+                    mana bond ni nenu
+                    value chesthune unta.
+                    🫶
+                </p>
+
+
+                <button
+                    class="next"
+                    onclick="finalPage()">
+
+                    One Last Surprise... 🎁
+
+                </button>
+
+            </div>
+
+        </div>
+    `;
+}
+
+
+/* =========================
+   SECRET PASSWORD
+========================= */
+
+function unlock(){
+
+    const input =
+        document.getElementById(
+            "password"
+        );
+
+
+    const error =
+        document.getElementById(
+            "error"
+        );
+
+
+    const secret =
+        document.getElementById(
+            "secretMessage"
+        );
+
+
+    if(
+
+        input.value
+        .trim()
+        .toLowerCase()
+        ===
+        "anjali"
+
+    ){
+
+        error.innerText="";
+
+        secret.style.display =
+            "block";
+
+        heartBurst();
+
+    }
+
+    else{
+
+        error.innerText =
+            "Hmm... wrong secret 😭 Try again ❤️";
+    }
+}
+
+
+/* =========================
+   FINAL PAGE
+========================= */
+
+function finalPage(){
+
+    app.innerHTML=`
+
+        <div class="card">
+
+            <div class="heart">
+                🎁
+            </div>
+
+
+            <h1>
+                Your Final Surprise
+            </h1>
+
+
+            <p class="final">
+                Ready, Ammayi Garu? 😏❤️
+            </p>
+
+
+            <p>
+                Click the button...
+                but don't blame me
+                if you smile. 😂
+            </p>
+
+
+            <button
+                class="surprise"
+                onclick="openSurprise()">
+
+                Open My Final Message 🎁
+
+            </button>
+
+
+            <div
+                id="finalMessage"
+                class="final-message"
+                style="display:none;">
+
+
+                <h2>
+                    ❤️ ANJALI ❤️
+                </h2>
+
+
+                <p>
+                    If you are reading this,
+                    just remember one thing...
+                </p>
+
+
+                <p>
+                    <b>
+                    You were my first trust,
+                    my first love,
+                    and someone I will always value.
+                    </b>
+                    ❤️
+                </p>
+
+
+                <p>
+                    I don't know what the
+                    future holds.
+                    But whatever happens,
+                    I genuinely wish
+                    happiness for you.
+                    🫶
+                </p>
+
+
+                <p>
+                    <b>
+                    Ni istam. ❤️
+                    </b>
+                </p>
+
+
+                <p>
+                    Always.
+                </p>
+
+
+                <h2>
+                    Thank you for being you. 🥺❤️
+                </h2>
+
+            </div>
+
+        </div>
+    `;
+}
+
+
+/* =========================
+   FINAL SURPRISE
+========================= */
+
+function openSurprise(){
+
+    const msg =
+        document.getElementById(
+            "finalMessage"
+        );
+
+
+    msg.style.display =
+        "block";
+
+
+    heartBurst();
+
+
+    setTimeout(
+        heartBurst,
+        500
+    );
+
+
+    setTimeout(
+        heartBurst,
+        1000
+    );
+}
+
+
+/* =========================
+   HEART BURST
+========================= */
+
+function heartBurst(){
+
+    for(
+        let i=0;
+        i<35;
+        i++
+    ){
+
+        setTimeout(()=>{
+
+            const h =
+                document.createElement(
+                    "div"
+                );
+
+
+            h.className =
+                "burst-heart";
+
+
+            h.innerText =
+                [
+                    "❤️",
+                    "💖",
+                    "💕",
+                    "✨"
+                ][
+                    Math.floor(
+                        Math.random()*4
+                    )
+                ];
+
+
+            document.body.appendChild(h);
+
+
+            const x =
+                (Math.random()-.5)*700;
+
+
+            const y =
+                (Math.random()-.5)*700;
+
+
+            setTimeout(()=>{
+
+                h.style.transform =
+                    `
+                    translate(
+                        ${x}px,
+                        ${y}px
+                    )
+                    scale(1.5)
+                    `;
+
+                h.style.opacity="0";
+
+            },50);
+
+
+            setTimeout(()=>{
+
+                h.remove();
+
+            },1600);
+
+        },i*35);
+    }
+}
+
+
+/* =========================
+   START
+========================= */
+
+homePage();
+
+</script>
+
+</body>
+</html>
